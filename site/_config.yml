@@ -1,0 +1,12 @@
+title: MAKE SPACE — Room to grow
+description: Clearer payment experiences for online businesses and merchants.
+lang: en
+url: https://mksp.my
+baseurl: ""
+markdown: kramdown
+permalink: pretty
+plugins: []
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
